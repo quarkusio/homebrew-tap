@@ -1,10 +1,11 @@
-# Generated with JReleaser 1.3.0 at 2026-12-02T08:53:54.029013329Z
+# Generated with JReleaser 1.27.0 at 2026-12-09T21:06:59.341759494Z
+
 class Quarkus < Formula
   desc "CLI for Quarkus"
   homepage "https://quarkus.io"
-  url "https://github.com/quarkusio/quarkus/releases/download/3.40.2/quarkus-cli-3.40.2.zip"
-  version "3.40.2"
-  sha256 "e4b862bb75d4a43bde15cc716f8a50838275ecc9908cf23d2fd916130d230817"
+  url "https://github.com/quarkusio/quarkus/releases/download/4.0.2/quarkus-cli-4.0.2.zip"
+  version "4.0.2"
+  sha256 "b63ede2ce352863ddb24c45f563e28557f4670e560cc435af71c46985b6de497"
   license "Apache-2.0"
 
 
@@ -15,6 +16,6 @@ class Quarkus < Formula
 
   test do
     output = shell_output("#{bin}/quarkus --version")
-    assert_match "3.40.2", output
+    assert_match "4.0.2", output
   end
 end
